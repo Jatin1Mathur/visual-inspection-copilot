@@ -1,0 +1,34 @@
+{
+  "embedder": "tfidf",
+  "questions": 32,
+  "chunks": 29,
+  "hit_rate@3": 0.906,
+  "mrr": 0.891,
+  "hard_paraphrase_hit_rate@3": 0.625,
+  "misses": [
+    {
+      "id": "p03",
+      "got": [
+        "defects/inclusion.md",
+        "inspection_procedure.md",
+        "defects/crazing.md"
+      ]
+    },
+    {
+      "id": "p04",
+      "got": [
+        "defects/crazing.md",
+        "defects/crazing.md",
+        "defects/crazing.md"
+      ]
+    },
+    {
+      "id": "p06",
+      "got": [
+        "defects/rolled-in_scale.md",
+        "defects/patches.md",
+        "inspection_procedure.md"
+      ]
+    }
+  ]
+}

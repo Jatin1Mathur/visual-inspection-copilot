@@ -1,0 +1,5 @@
+{
+  "classification_metrics.json": {"accuracy": 0.95, "macro_f1": 0.95},
+  "detection_metrics.json": {"mAP50": 0.70},
+  "rag_metrics_tfidf.json": {"hit_rate@3": 0.90}
+}

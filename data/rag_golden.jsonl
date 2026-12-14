@@ -1,0 +1,32 @@
+{"id": "q01", "question": "Why does the strip show a network of fine cracks like dried mud?", "expected_source": "defects/crazing.md"}
+{"id": "q02", "question": "Work rolls have fire cracks, which defect can this cause on the strip?", "expected_source": "defects/crazing.md"}
+{"id": "q03", "question": "How do I fix crazing caused by uneven cooling on the run-out table?", "expected_source": "defects/crazing.md"}
+{"id": "q04", "question": "Dark spots stretched in rolling direction from slag trapped during casting", "expected_source": "defects/inclusion.md"}
+{"id": "q05", "question": "Who should get the heat number when non-metallic particles are found?", "expected_source": "defects/inclusion.md"}
+{"id": "q06", "question": "When is a metallographic sample needed?", "expected_source": "defects/inclusion.md"}
+{"id": "q07", "question": "Irregular areas with different brightness and clear edges on the surface", "expected_source": "defects/patches.md"}
+{"id": "q08", "question": "Could an oil or water leak above the strip path cause surface marks?", "expected_source": "defects/patches.md"}
+{"id": "q09", "question": "Small craters and pits make the surface rough, what causes that?", "expected_source": "defects/pitted_surface.md"}
+{"id": "q10", "question": "Check pickling time and acid concentration for which defect?", "expected_source": "defects/pitted_surface.md"}
+{"id": "q11", "question": "Pits reduce usable thickness on exposed parts, how is it graded?", "expected_source": "defects/pitted_surface.md"}
+{"id": "q12", "question": "Iron oxide pressed into the surface during rolling", "expected_source": "defects/rolled-in_scale.md"}
+{"id": "q13", "question": "Descaler pressure is low and nozzles are clogged, what defect follows?", "expected_source": "defects/rolled-in_scale.md"}
+{"id": "q14", "question": "Secondary scale forms because of long delays before the finishing mill", "expected_source": "defects/rolled-in_scale.md"}
+{"id": "q15", "question": "Thin straight lines along the rolling direction", "expected_source": "defects/scratches.md"}
+{"id": "q16", "question": "A seized table roller that does not turn freely", "expected_source": "defects/scratches.md"}
+{"id": "q17", "question": "Guides with sharp edges or stuck particles", "expected_source": "defects/scratches.md"}
+{"id": "q18", "question": "When is a defect graded major?", "expected_source": "inspection_procedure.md"}
+{"id": "q19", "question": "What happens if classification confidence is below 0.6?", "expected_source": "inspection_procedure.md"}
+{"id": "q20", "question": "Major defects on three coils in a row, who must be informed?", "expected_source": "inspection_procedure.md"}
+{"id": "q21", "question": "What must an inspection report contain?", "expected_source": "inspection_procedure.md"}
+{"id": "q22", "question": "Which reports must an inspector confirm before the coil is released?", "expected_source": "inspection_procedure.md"}
+{"id": "q23", "question": "How many inclusions count as a cluster?", "expected_source": "defects/inclusion.md"}
+{"id": "q24", "question": "Repeated defect at the same width position points to which machine part?", "expected_source": "inspection_procedure.md"}
+{"id": "p01", "question": "The sheet looks like cracked earth all over", "expected_source": "defects/crazing.md", "hard": true}
+{"id": "p02", "question": "Foreign material from the steel melt is visible in the metal", "expected_source": "defects/inclusion.md", "hard": true}
+{"id": "p03", "question": "Blotchy discoloured regions on the coil", "expected_source": "defects/patches.md", "hard": true}
+{"id": "p04", "question": "Tiny holes everywhere in the metal", "expected_source": "defects/pitted_surface.md", "hard": true}
+{"id": "p05", "question": "Oxide layer got squashed into the steel by the mill", "expected_source": "defects/rolled-in_scale.md", "hard": true}
+{"id": "p06", "question": "Long thin marks left by the conveyor", "expected_source": "defects/scratches.md", "hard": true}
+{"id": "p07", "question": "Who decides if a bad coil may ship?", "expected_source": "inspection_procedure.md", "hard": true}
+{"id": "p08", "question": "The camera model is only 45 percent sure, what now?", "expected_source": "inspection_procedure.md", "hard": true}

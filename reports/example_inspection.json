@@ -1,0 +1,166 @@
+{
+  "scratches_122.jpg": {
+    "probabilities": {
+      "crazing": 0.0129,
+      "inclusion": 0.0304,
+      "patches": 0.0277,
+      "pitted_surface": 0.018,
+      "rolled-in_scale": 0.0094,
+      "scratches": 0.9015
+    },
+    "detections": [
+      {
+        "label": "scratches",
+        "confidence": 0.8051,
+        "box": [
+          14.6,
+          0.7,
+          67.4,
+          198.2
+        ]
+      }
+    ],
+    "report": {
+      "defect_type": "scratches",
+      "confidence": 0.9015,
+      "defect_count": 1,
+      "affected_area_pct": 27.0,
+      "severity": "major",
+      "needs_review": false,
+      "summary": "Scratches detected, graded major. Causes and actions are taken from the defect catalogue.",
+      "likely_causes": [
+        "Relative movement between the strip and guides, table rollers or coiler parts",
+        "Hard particles or foreign bodies stuck on guides or rolls",
+        "Rollers that do not turn (seized table rollers)"
+      ],
+      "corrective_actions": [
+        "Inspect guides and side guides for wear, sharp edges or stuck particles",
+        "Check that all table rollers turn freely and replace seized rollers",
+        "Check the speed match between strip and rollers at the coiler"
+      ],
+      "sources": [
+        "defects/scratches.md#likely-causes",
+        "defects/scratches.md#corrective-actions"
+      ],
+      "grounded": true,
+      "writer": "template"
+    }
+  },
+  "inclusion_125.jpg": {
+    "probabilities": {
+      "crazing": 0.0154,
+      "inclusion": 0.8216,
+      "patches": 0.0127,
+      "pitted_surface": 0.1251,
+      "rolled-in_scale": 0.0099,
+      "scratches": 0.0151
+    },
+    "detections": [
+      {
+        "label": "inclusion",
+        "confidence": 0.7927,
+        "box": [
+          87.7,
+          122.2,
+          120.4,
+          195.3
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.7847,
+        "box": [
+          105.7,
+          13.5,
+          126.4,
+          79.1
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.6513,
+        "box": [
+          57.8,
+          30.4,
+          74.4,
+          75.1
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.6408,
+        "box": [
+          85.7,
+          0.1,
+          101.4,
+          27.3
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.5447,
+        "box": [
+          32.9,
+          141.5,
+          48.4,
+          173.2
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.4588,
+        "box": [
+          144.1,
+          47.5,
+          168.8,
+          93.2
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.2952,
+        "box": [
+          134.3,
+          90.4,
+          157.3,
+          163.3
+        ]
+      },
+      {
+        "label": "inclusion",
+        "confidence": 0.288,
+        "box": [
+          131.5,
+          46.8,
+          168.7,
+          123.8
+        ]
+      }
+    ],
+    "report": {
+      "defect_type": "inclusion",
+      "confidence": 0.8216,
+      "defect_count": 8,
+      "affected_area_pct": 26.0,
+      "severity": "major",
+      "needs_review": false,
+      "summary": "Inclusion detected, graded major. Causes and actions are taken from the defect catalogue.",
+      "likely_causes": [
+        "Non-metallic particles (oxides, slag, refractory material) trapped in the steel during",
+        "Mould powder or slag entrapment at the caster",
+        "Particles close to the surface that are stretched out by rolling"
+      ],
+      "corrective_actions": [
+        "Report the coil and heat number to steelmaking for a cleanliness check",
+        "Review ladle and tundish practice and the casting speed of the affected heat",
+        "Take a sample for metallographic analysis if inclusions repeat on several coils"
+      ],
+      "sources": [
+        "defects/inclusion.md#likely-causes",
+        "defects/inclusion.md#corrective-actions"
+      ],
+      "grounded": true,
+      "writer": "template"
+    }
+  }
+}
